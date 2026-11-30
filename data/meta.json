@@ -1,0 +1,28 @@
+{
+ "source": "중앙응급의료센터 응급의료포털 E-Gen 약국 찾기",
+ "sourceUrl": "https://e-gen.or.kr/egen/search_pharmacy.do",
+ "nightListUrl": "https://e-gen.or.kr/egen/search_pharmacy.do?searchType=general",
+ "sourceDate": "2026-11-30",
+ "collectedAt": "2026-11-30 13:00 KST",
+ "total": 24953,
+ "closed": 582,
+ "detail": 2071,
+ "special": 8364,
+ "night": 836,
+ "lateEvening": 2071,
+ "lateNight": 695,
+ "sunday": 5804,
+ "holiday": 6759,
+ "officialNight": 691,
+ "officialNightTotal": 738,
+ "officialNightMatched": 691,
+ "sidoCount": 16,
+ "sigunguCount": 257,
+ "withCoords": 24939,
+ "maxClose": 2820,
+ "crossCheck": {
+  "crawled_unique": 25430,
+  "grid_unique": 25535,
+  "note": "지도 반경 검색 수집본(25,430)과 시도별 전체 목록(25,535)을 교차 확인. 차이는 수집 시점 차이와 목록 갱신 때문."
+ }
+}

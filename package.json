@@ -1,0 +1,32 @@
+{
+  "name": "night-pharmacy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "전국 약국 심야·공휴일·야간 영업시간 찾기 (공공데이터 기반 정적 SEO 사이트)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "data": "python3 scripts/build_data.py",
+    "data:fetch": "python3 scripts/fetch_grid.py",
+    "data:crawl": "python3 scripts/crawl_egen.py",
+    "qa": "python3 scripts/qa.py / /region/seoul /region/seoul/gangnam-gu"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
