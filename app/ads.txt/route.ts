@@ -8,6 +8,8 @@ import { SITE } from "@/lib/site";
 export const dynamic = "force-static";
 
 const GOOGLE_TAG_ID = "f08c47fec0942fa0";
+// 환경변수가 비어 있어도 계정 기본 게시자 ID로 응답한다.
+const DEFAULT_ADSENSE_ID = "ca-pub-6276301031742679";
 
 function toPublisherId(adsenseId: string): string {
   const trimmed = adsenseId.trim();
@@ -15,7 +17,7 @@ function toPublisherId(adsenseId: string): string {
 }
 
 export function GET() {
-  const adsenseId = SITE.adsenseId.trim();
+  const adsenseId = (SITE.adsenseId || DEFAULT_ADSENSE_ID).trim();
 
   const body = adsenseId
     ? `google.com, ${toPublisherId(adsenseId)}, DIRECT, ${GOOGLE_TAG_ID}\n`
