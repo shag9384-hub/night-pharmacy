@@ -7,6 +7,7 @@ import SearchWidget from "@/components/SearchWidget";
 import Faq, { faqJsonLd } from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import AdSlot from "@/components/AdSlot";
+import PartnerPicks from "@/components/PartnerPicks";
 import { DATA_NOTE, type Faq as FaqItem } from "@/lib/text";
 
 export const metadata: Metadata = {
@@ -215,6 +216,8 @@ export default function HomePage() {
         </section>
 
         <Faq items={HOME_FAQ} />
+
+        <PartnerPicks />
 
         <section className="rounded-2xl bg-ink-100/60 p-5 text-[13px] leading-relaxed text-ink-500">
           <h2 className="text-[15px] font-bold text-deep-900">데이터 안내</h2>
